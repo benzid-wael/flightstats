@@ -46,3 +46,5 @@ docs/_build
 *~
 *.sw[pox]
 *.bkp
+config.bat
+node_modules
